@@ -1,0 +1,29 @@
+body{
+   background-image:url(fondo_1.jpg);
+   color:#eab676;
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+
+}
+ 
+footer{
+  color:#eeeee4;
+}
+
+.caja{
+  width:200px;
+  height:100px;
+  border:2px solid #dfc8a2;
+  background-color:#154c79;
+  padding:20px;
+  margin:50px;
+/* forma abreviada de poner el padding. por orden empieza arriba y en el sentido de las agujas de reloj*/
+
+  padding:20px 80px 20px 80px; 
+
+/*así el navegador entiende 20px arriba y abajo y derecha izquierda 80px*/
+  padding:20px 80px;
+}
+
